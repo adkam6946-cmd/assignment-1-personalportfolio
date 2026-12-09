@@ -1,0 +1,137 @@
+
+body {
+    background-color: #f2f7f2;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+header {
+    background-color: #005457;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #173f63;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+
+.about-content {
+    text-align: center;
+}
+
+.about-content img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.about-content p {
+    line-height: 1;
+}
+
+
+
+.skill-card {
+    background-color: #eaf2f8;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.skill-card h3 {
+    color: #173f63;
+}
+
+
+
+.experience-card {
+    background-color: #f5f7f9;
+    border-left: 4px solid #0877b9;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.experience-card h3 {
+    color: #173f63;
+}
+
+.experience-card h4 {
+    color: #0877b9;
+}
+
+
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap:50px;
+}
+
+.service-card {
+    width: 300px;;
+    background-color: #eaf2f8;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+
+#contact {
+    background-color: #005457;
+    color: white;
+}
+
+#contact h2 {
+    color: rgb(255, 255, 255);
+}
+
+#contact a {
+    background-color: #00959a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.Allrightsreserved {
+    background-color: #102b45;
+    color: white;
+    text-align: center;
+    padding:30px;
+}
